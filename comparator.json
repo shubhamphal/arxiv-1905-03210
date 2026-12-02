@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Arxiv190503210.arxiv_1905_03210",
+    "Arxiv190503210.homogeneous_block_count_eq",
+    "Arxiv190503210.homogeneous_word_length_eq",
+    "Arxiv190503210.homogeneous_right_coset_rigidity",
+    "Arxiv190503210.alternating_braid_monoid_iff"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}
